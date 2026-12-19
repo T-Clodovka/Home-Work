@@ -1,4 +1,4 @@
-package ru.tclass.oop.math;
+package math;
 
 public class MathUtils {
     public static int add(int a, int b) {

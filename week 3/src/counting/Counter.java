@@ -1,4 +1,4 @@
-package ru.tclass.oop.counting;
+package counting;
 
 public class Counter {
     private static int count = 0;

@@ -1,10 +1,10 @@
-package ru.tclass.oop;
+package app;
 
-import ru.tclass.oop.banking.BankAccount;
-import ru.tclass.oop.counting.Counter;
-import ru.tclass.oop.inheritance.Child;
-import ru.tclass.oop.math.Constants;
-import ru.tclass.oop.math.MathUtils;
+import banking.BankAccount;
+import counting.Counter;
+import inheritance.Child;
+import math.Constants;
+import math.MathUtils;
 
 public class Week3 {
     void main() {

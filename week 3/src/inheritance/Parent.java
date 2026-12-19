@@ -1,4 +1,4 @@
-package ru.tclass.oop.inheritance;
+package inheritance;
 
 public class Parent {
     public final String displayMessage() {

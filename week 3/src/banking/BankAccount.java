@@ -1,4 +1,4 @@
-package ru.tclass.oop.banking;
+package banking;
 
 public class BankAccount {
     private final String accountNumber;

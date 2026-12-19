@@ -6,7 +6,7 @@ import inheritance.Child;
 import math.Constants;
 import math.MathUtils;
 
-public class Week3 {
+public class main {
     void main() {
         var account = new BankAccount("001234");
         IO.println("Номер счёта: " + account.getAccountNumber());
